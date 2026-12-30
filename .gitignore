@@ -1,0 +1,15 @@
+# Keep local projects, saves and maintenance tools out of this skill library.
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/skills/
+!/skills/**/
+!/skills/*/*/SKILL.md
+!/skills/*/*/LICENSE
+!/skills/*/*/NOTICE
+!/skills/*/*/agents/openai.yaml
+!/skills/team/game-studio/assets/handoff.md
+!/skills/team/game-studio/references/*.md
+!/skills/workflows/game-loop/references/*.md
+!/skills/workflows/game-loop/scripts/game_loop.py

@@ -1,0 +1,4 @@
+interface:
+  display_name: "游戏流程复测"
+  short_description: "从玩家的下一步提示走到确认、取消和读档，定位无法继续的流程与重复结算"
+  default_prompt: "用 $game-flow-audit 独立走一条玩家路线，验证临界资源、取消和恢复。"

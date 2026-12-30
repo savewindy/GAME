@@ -1,0 +1,4 @@
+interface:
+  display_name: "游戏画面独立复审"
+  short_description: "在游戏实际显示尺寸核对角色、引导、遮挡和连续动作，记录可复看的画面证据"
+  default_prompt: "用 $game-art-review 对照基准和新版实机画面，复看关键尺寸、遮挡与操作状态。"

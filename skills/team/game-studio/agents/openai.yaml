@@ -1,0 +1,4 @@
+interface:
+  display_name: "四人游戏工作室"
+  short_description: "由项目经理协调开发、独立试玩和美术审查，把一条可玩路线从策划推进到复测交付"
+  default_prompt: "请用 $game-studio 组建四人游戏团队，你兼任项目经理和策划，调度开发、测试和美术三位智能体，读取项目交接后继续上一轮。"
